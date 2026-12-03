@@ -2,7 +2,7 @@
   "name": "require-one-of",
   "description": "Require the first available module from a list of package names with graceful fallbacks.",
   "homepage": "https://github.com/Kikobeats/require-one-of",
-  "version": "1.0.25",
+  "version": "1.0.26",
   "main": "src/index.js",
   "author": {
     "email": "josefrancisco.verdu@gmail.com",
